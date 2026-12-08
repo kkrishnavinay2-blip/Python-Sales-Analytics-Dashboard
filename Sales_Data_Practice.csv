@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Unit_Price,Sales,Profit
+ORD0001,2025-03-13,Priya Reddy,Mobile,Electronics,North,1,18695.67,18695.67,2228.2
+ORD0002,2025-09-16,Meera Iyer,Pen Pack,Office Supplies,North,1,110.97,110.97,17.68
+ORD0003,2025-04-23,Ananya Das,Office Chair,Furniture,East,6,6655.88,39935.28,6676.8
+ORD0004,2025-03-21,Sneha Rao,Laptop,Electronics,East,2,43331.5,86663.0,11650.98
+ORD0005,2025-06-26,Meera Iyer,Mobile,Electronics,East,1,17654.19,17654.19,2426.33
+ORD0006,2025-07-13,Priya Reddy,Laptop,Electronics,East,6,41727.34,250364.04,25029.44
+ORD0007,2025-12-05,Sneha Rao,Notebook,Office Supplies,East,5,76.06,380.3,50.4
+ORD0008,2025-08-21,Kavya Nair,Mobile,Electronics,South,2,19055.47,38110.94,5366.79
+ORD0009,2025-12-16,Priya Reddy,Notebook,Office Supplies,South,3,76.28,228.84,38.46
+ORD0010,2025-11-24,Rohan Patel,Office Chair,Furniture,South,2,6460.75,12921.5,1591.82
+ORD0011,2025-06-11,Vikram Singh,Notebook,Office Supplies,East,1,76.53,76.53,9.63
+ORD0012,2025-06-11,Sneha Rao,Mobile,Electronics,West,2,19189.83,38379.66,6553.28
+ORD0013,2025-05-07,Rohan Patel,Pen Pack,Office Supplies,East,6,119.21,715.26,119.93
+ORD0014,2025-03-12,Rohan Patel,Pen Pack,Office Supplies,West,5,118.07,590.35,94.15
+ORD0015,2025-03-23,Vikram Singh,Mobile,Electronics,North,1,19039.98,19039.98,1988.81
+ORD0016,2025-05-09,Rohan Patel,Pen Pack,Office Supplies,North,4,121.84,487.36,99.54
+ORD0017,2025-11-25,Kavya Nair,Mobile,Electronics,North,6,19108.19,114649.14,22945.93
+ORD0018,2025-05-15,Rohan Patel,Desk,Furniture,South,4,8507.75,34031.0,2740.15
+ORD0019,2025-11-08,Sneha Rao,Mobile,Electronics,South,6,17419.52,104517.12,19046.36
+ORD0020,2025-09-29,Aarav Sharma,Notebook,Office Supplies,East,2,80.5,161.0,41.88
+ORD0021,2025-06-07,Sneha Rao,Printer Paper,Office Supplies,North,1,328.26,328.26,60.84
+ORD0022,2025-09-06,Priya Reddy,Office Chair,Furniture,South,5,6964.83,34824.15,3263.18
+ORD0023,2025-05-16,Rohan Patel,Headphones,Electronics,West,6,2490.11,14940.66,2509.56
+ORD0024,2025-06-09,Vikram Singh,Office Chair,Furniture,East,5,6765.48,33827.4,6440.02
+ORD0025,2025-02-02,Kavya Nair,Printer Paper,Office Supplies,North,5,347.28,1736.4,285.85
+ORD0026,2025-11-20,Aarav Sharma,Office Chair,Furniture,South,5,6209.03,31045.15,2836.25
+ORD0027,2025-05-02,Arjun Mehta,Mobile,Electronics,West,1,19035.75,19035.75,1738.67
+ORD0028,2025-10-20,Meera Iyer,Office Chair,Furniture,West,5,6117.6,30588.0,7025.52
+ORD0029,2025-02-19,Vikram Singh,Office Chair,Furniture,East,4,6819.8,27279.2,3013.41
+ORD0030,2025-12-11,Priya Reddy,Pen Pack,Office Supplies,North,4,119.37,477.48,119.96
+ORD0031,2025-05-08,Sneha Rao,Pen Pack,Office Supplies,South,6,116.91,701.46,192.97
+ORD0032,2025-05-08,Priya Reddy,Printer Paper,Office Supplies,West,2,345.63,691.26,117.61
+ORD0033,2025-01-08,Priya Reddy,Mobile,Electronics,South,1,18438.18,18438.18,3069.85
+ORD0034,2025-07-25,Aarav Sharma,Headphones,Electronics,South,4,2494.26,9977.04,1139.37
+ORD0035,2025-08-21,Arjun Mehta,Pen Pack,Office Supplies,West,1,129.32,129.32,21.69
+ORD0036,2025-01-30,Meera Iyer,Printer Paper,Office Supplies,North,2,332.63,665.26,105.9
+ORD0037,2025-09-29,Rahul Kumar,Notebook,Office Supplies,North,1,74.24,74.24,15.28
+ORD0038,2025-05-01,Vikram Singh,Mobile,Electronics,North,2,16757.34,33514.68,3045.6
+ORD0039,2025-08-03,Meera Iyer,Office Chair,Furniture,East,5,6598.3,32991.5,5908.81
+ORD0040,2025-05-16,Vikram Singh,Desk,Furniture,South,2,9244.41,18488.82,2408.53
+ORD0041,2025-02-07,Aarav Sharma,Desk,Furniture,West,4,8735.3,34941.2,6998.66
+ORD0042,2025-03-09,Kavya Nair,Mobile,Electronics,North,1,18108.39,18108.39,2914.39
+ORD0043,2025-10-06,Arjun Mehta,Office Chair,Furniture,North,3,6276.39,18829.17,2826.44
+ORD0044,2025-05-16,Priya Reddy,Desk,Furniture,North,6,8429.16,50574.96,11151.79
+ORD0045,2025-06-25,Sneha Rao,Headphones,Electronics,East,3,2412.7,7238.1,822.98
+ORD0046,2025-02-17,Vikram Singh,Printer Paper,Office Supplies,East,3,372.7,1118.1,304.46
+ORD0047,2025-05-15,Rahul Kumar,Laptop,Electronics,West,1,40881.5,40881.5,4126.22
+ORD0048,2025-12-20,Rahul Kumar,Pen Pack,Office Supplies,North,5,110.59,552.95,73.84
+ORD0049,2025-01-22,Arjun Mehta,Notebook,Office Supplies,East,5,80.67,403.35,79.61
+ORD0050,2025-02-22,Kavya Nair,Laptop,Electronics,West,3,40051.71,120155.13,14409.57
+ORD0051,2025-04-01,Vikram Singh,Headphones,Electronics,North,2,2645.84,5291.68,1249.86
+ORD0052,2025-07-30,Sneha Rao,Headphones,Electronics,East,6,2669.79,16018.74,3286.75
+ORD0053,2025-08-29,Sneha Rao,Headphones,Electronics,South,6,2343.24,14059.44,3086.7
+ORD0054,2025-04-27,Sneha Rao,Printer Paper,Office Supplies,North,3,339.09,1017.27,267.71
+ORD0055,2025-05-23,Kavya Nair,Office Chair,Furniture,West,4,6321.39,25285.56,5519.75
+ORD0056,2025-04-02,Meera Iyer,Notebook,Office Supplies,East,1,75.08,75.08,22.12
+ORD0057,2025-06-10,Vikram Singh,Laptop,Electronics,North,1,42648.96,42648.96,5770.83
+ORD0058,2025-08-12,Aarav Sharma,Pen Pack,Office Supplies,South,5,114.05,570.25,72.99
+ORD0059,2025-06-19,Meera Iyer,Notebook,Office Supplies,East,4,74.5,298.0,71.39
+ORD0060,2025-12-08,Vikram Singh,Mobile,Electronics,East,6,19152.13,114912.78,18517.0
+ORD0061,2025-08-04,Vikram Singh,Pen Pack,Office Supplies,South,6,116.08,696.48,99.54
+ORD0062,2025-05-27,Sneha Rao,Desk,Furniture,West,4,9069.03,36276.12,2904.45
+ORD0063,2025-09-19,Ananya Das,Notebook,Office Supplies,South,4,79.25,317.0,76.59
+ORD0064,2025-06-21,Priya Reddy,Mobile,Electronics,South,3,18044.5,54133.5,9812.81
+ORD0065,2025-01-24,Sneha Rao,Desk,Furniture,West,2,9441.45,18882.9,1955.83
+ORD0066,2025-04-10,Vikram Singh,Mobile,Electronics,West,4,17753.59,71014.36,12836.73
+ORD0067,2025-02-24,Vikram Singh,Pen Pack,Office Supplies,South,2,113.23,226.46,55.2
+ORD0068,2025-05-08,Priya Reddy,Headphones,Electronics,West,6,2507.18,15043.08,1324.32
+ORD0069,2025-11-01,Kavya Nair,Headphones,Electronics,West,4,2567.03,10268.12,2444.46
+ORD0070,2025-09-01,Ananya Das,Pen Pack,Office Supplies,East,5,118.96,594.8,88.42
+ORD0071,2025-09-06,Sneha Rao,Office Chair,Furniture,East,6,6268.4,37610.4,7688.62
+ORD0072,2025-06-21,Kavya Nair,Printer Paper,Office Supplies,North,1,361.96,361.96,58.71
+ORD0073,2025-12-28,Sneha Rao,Headphones,Electronics,North,2,2392.5,4785.0,914.09
+ORD0074,2025-02-01,Sneha Rao,Pen Pack,Office Supplies,West,4,116.75,467.0,95.21
+ORD0075,2025-10-22,Vikram Singh,Pen Pack,Office Supplies,West,5,128.56,642.8,79.4
+ORD0076,2025-08-03,Rohan Patel,Laptop,Electronics,South,3,40646.68,121940.04,17364.0
+ORD0077,2025-07-19,Kavya Nair,Printer Paper,Office Supplies,West,2,337.28,674.56,139.91
+ORD0078,2025-10-01,Aarav Sharma,Headphones,Electronics,West,4,2667.82,10671.28,2528.19
+ORD0079,2025-08-25,Rahul Kumar,Laptop,Electronics,North,1,42959.28,42959.28,4369.47
+ORD0080,2025-06-22,Vikram Singh,Desk,Furniture,East,4,8751.39,35005.56,5347.17
+ORD0081,2025-10-04,Aarav Sharma,Pen Pack,Office Supplies,East,3,126.43,379.29,77.62
+ORD0082,2025-01-21,Aarav Sharma,Office Chair,Furniture,South,6,6051.36,36308.16,8465.82
+ORD0083,2025-08-31,Priya Reddy,Office Chair,Furniture,South,1,6626.19,6626.19,783.0
+ORD0084,2025-11-07,Meera Iyer,Printer Paper,Office Supplies,North,6,336.35,2018.1,376.18
+ORD0085,2025-06-09,Meera Iyer,Headphones,Electronics,West,3,2343.24,7029.72,591.26
+ORD0086,2025-11-18,Sneha Rao,Pen Pack,Office Supplies,North,6,114.21,685.26,155.26
+ORD0087,2025-10-17,Aarav Sharma,Desk,Furniture,East,6,9144.59,54867.54,5452.12
+ORD0088,2025-06-24,Aarav Sharma,Pen Pack,Office Supplies,West,6,117.51,705.06,148.82
+ORD0089,2025-08-24,Rahul Kumar,Printer Paper,Office Supplies,West,1,346.28,346.28,64.13
+ORD0090,2025-11-12,Rohan Patel,Headphones,Electronics,West,6,2508.7,15052.2,2770.71
+ORD0091,2025-06-15,Sneha Rao,Printer Paper,Office Supplies,North,4,368.24,1472.96,333.84
+ORD0092,2025-11-09,Vikram Singh,Desk,Furniture,East,4,8631.16,34524.64,5328.99
+ORD0093,2025-04-19,Kavya Nair,Laptop,Electronics,East,4,44358.4,177433.6,19357.01
+ORD0094,2025-05-22,Rohan Patel,Notebook,Office Supplies,North,3,84.87,254.61,62.69
+ORD0095,2025-10-12,Sneha Rao,Office Chair,Furniture,West,1,6231.01,6231.01,903.67
+ORD0096,2025-04-24,Vikram Singh,Printer Paper,Office Supplies,South,4,366.4,1465.6,200.42
+ORD0097,2025-09-29,Kavya Nair,Desk,Furniture,West,6,9117.44,54704.64,8518.7
+ORD0098,2025-05-09,Sneha Rao,Notebook,Office Supplies,North,3,82.6,247.8,41.82
+ORD0099,2025-12-20,Rahul Kumar,Office Chair,Furniture,South,3,6104.34,18313.02,3035.17
+ORD0100,2025-09-26,Meera Iyer,Office Chair,Furniture,East,6,6483.57,38901.42,7622.1
+ORD0101,2025-06-04,Aarav Sharma,Mobile,Electronics,South,2,17413.19,34826.38,4797.02
+ORD0102,2025-12-24,Rahul Kumar,Desk,Furniture,West,1,9682.98,9682.98,1631.94
+ORD0103,2025-08-14,Kavya Nair,Mobile,Electronics,South,1,18213.3,18213.3,2824.95
+ORD0104,2025-02-03,Vikram Singh,Laptop,Electronics,West,3,44963.95,134891.85,21102.03
+ORD0105,2025-03-18,Meera Iyer,Mobile,Electronics,East,5,18372.8,91864.0,8137.08
+ORD0106,2025-11-07,Meera Iyer,Mobile,Electronics,South,2,16901.14,33802.28,6838.57
+ORD0107,2025-10-29,Vikram Singh,Pen Pack,Office Supplies,East,4,127.84,511.36,88.73
+ORD0108,2025-04-17,Sneha Rao,Laptop,Electronics,East,5,45091.93,225459.65,21616.48
+ORD0109,2025-03-22,Aarav Sharma,Mobile,Electronics,West,2,17250.81,34501.62,5807.27
+ORD0110,2025-04-29,Arjun Mehta,Printer Paper,Office Supplies,East,6,355.25,2131.5,367.53
+ORD0111,2025-11-17,Meera Iyer,Printer Paper,Office Supplies,South,1,360.49,360.49,103.21
+ORD0112,2025-05-17,Rahul Kumar,Pen Pack,Office Supplies,North,1,120.86,120.86,28.59
+ORD0113,2025-10-19,Arjun Mehta,Laptop,Electronics,West,2,43966.46,87932.92,15406.47
+ORD0114,2025-05-20,Rohan Patel,Mobile,Electronics,West,4,18543.39,74173.56,14238.16
+ORD0115,2025-06-15,Meera Iyer,Printer Paper,Office Supplies,East,1,355.49,355.49,99.57
+ORD0116,2025-10-22,Meera Iyer,Laptop,Electronics,North,1,40178.37,40178.37,7549.02
+ORD0117,2025-08-29,Rohan Patel,Desk,Furniture,West,5,8337.93,41689.65,8379.75
+ORD0118,2025-09-09,Priya Reddy,Desk,Furniture,West,2,9715.6,19431.2,2909.66
+ORD0119,2025-03-24,Kavya Nair,Notebook,Office Supplies,West,4,77.87,311.48,74.95
+ORD0120,2025-10-09,Aarav Sharma,Printer Paper,Office Supplies,West,3,359.1,1077.3,206.93
